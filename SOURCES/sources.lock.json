@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "tornado-6.5.2.tar.gz",
+      "gost12": "709de1f2ebf700a38389564e6edec4d73e3f2b1ca3db03d42d1b64a916d44661",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "tornado-6.5.2.tar.gz",
+      "remote_url": "https://files.pythonhosted.org/packages/09/ce/1eb500eae19f4648281bb2186927bb062d2438c2e5093d1360391afd2f90/tornado-6.5.2.tar.gz",
+      "sha256": "ab53c8f9a0fa351e2c0741284e06c7a45da86afb544133201c5cc8578eb076a0",
+      "size": 510821,
+      "token": "https://files.pythonhosted.org/packages/09/ce/1eb500eae19f4648281bb2186927bb062d2438c2e5093d1360391afd2f90/tornado-6.5.2.tar.gz",
+      "wanted": "tornado-6.5.2.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "python3-tornado",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "6.5.2-1",
+    "name": "python3-tornado",
+    "release": "1",
+    "version": "6.5.2"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "python3-tornado.spec",
+    "gost12": "62ddb9ce380b8ab8a9c9b860652f49d4fc473d5f6a5849d41b088ae9c6fa1f6f",
+    "preprocessed_sha256": "310edbcfaa00a0a54df14bac4f7159ee4e0bd17390d405b3aecf49c98bde1c96",
+    "sha256": "73335826bdbc0b53d83315b802c6025aa71bab33aec62c8d19ab882b6b12b0d7"
+  }
+}

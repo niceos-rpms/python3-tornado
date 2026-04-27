@@ -1,0 +1,63 @@
+{
+  "actions": [],
+  "diff": {
+    "package": "python3-tornado",
+    "package_fields": {
+      "epoch": {
+        "changed": false,
+        "new": null,
+        "old": null
+      },
+      "evr": {
+        "changed": false,
+        "new": "6.5.2-1",
+        "old": "6.5.2-1"
+      },
+      "name": {
+        "changed": false,
+        "new": "python3-tornado",
+        "old": "python3-tornado"
+      },
+      "release": {
+        "changed": false,
+        "new": "1",
+        "old": "1"
+      },
+      "version": {
+        "changed": false,
+        "new": "6.5.2",
+        "old": "6.5.2"
+      }
+    },
+    "sources": {
+      "added": [],
+      "changed_same_name": [],
+      "kind_or_index_changed": [],
+      "new_total": 1,
+      "old_total": 1,
+      "removed": [],
+      "unchanged": [
+        "tornado-6.5.2.tar.gz"
+      ]
+    },
+    "spec": {
+      "changed_vs_dst": false,
+      "changed_vs_lock": false,
+      "dst_sha256": "73335826bdbc0b53d83315b802c6025aa71bab33aec62c8d19ab882b6b12b0d7",
+      "exists_in_core": true,
+      "new_sha256": "73335826bdbc0b53d83315b802c6025aa71bab33aec62c8d19ab882b6b12b0d7",
+      "old_lock_sha256": "73335826bdbc0b53d83315b802c6025aa71bab33aec62c8d19ab882b6b12b0d7"
+    },
+    "spec_file": "python3-tornado.spec",
+    "status": "existing"
+  },
+  "dry_run": false,
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "mode": "update",
+  "package": "python3-tornado",
+  "run_id": "20260427T175349Z"
+}

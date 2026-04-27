@@ -1,0 +1,134 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://pypi.python.org/pypi/tornado"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache-2.0"
+          }
+        }
+      ],
+      "name": "python3-tornado",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "python3-tornado"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "6.5.2-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "73335826bdbc0b53d83315b802c6025aa71bab33aec62c8d19ab882b6b12b0d7"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "dca80a055273d8f7c63e3c3b9345f6f6003a14f3e22f2e69a2de0a081cc19dc5"
+        }
+      ],
+      "purl": "pkg:rpm/python3-tornado@6.5.2-1",
+      "type": "library",
+      "version": "6.5.2-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "ab53c8f9a0fa351e2c0741284e06c7a45da86afb544133201c5cc8578eb076a0"
+        }
+      ],
+      "name": "tornado-6.5.2.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://files.pythonhosted.org/packages/09/ce/1eb500eae19f4648281bb2186927bb062d2438c2e5093d1360391afd2f90/tornado-6.5.2.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "tornado-6.5.2.tar.gz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "name": "tornado",
+      "properties": [
+        {
+          "name": "niceos:shadow_of_rpm",
+          "value": "python3-tornado"
+        },
+        {
+          "name": "niceos:package_dir",
+          "value": "python3-tornado"
+        }
+      ],
+      "purl": "pkg:pypi/tornado@6.5.2",
+      "type": "library",
+      "version": "6.5.2"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://pypi.python.org/pypi/tornado"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache-2.0"
+          }
+        }
+      ],
+      "name": "python3-tornado",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "python3-tornado"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "6.5.2-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "73335826bdbc0b53d83315b802c6025aa71bab33aec62c8d19ab882b6b12b0d7"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "dca80a055273d8f7c63e3c3b9345f6f6003a14f3e22f2e69a2de0a081cc19dc5"
+        }
+      ],
+      "purl": "pkg:rpm/python3-tornado@6.5.2-1",
+      "type": "library",
+      "version": "6.5.2-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
